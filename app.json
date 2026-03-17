@@ -38,6 +38,12 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Pragya needs your location to match you with nearby drivers."
+        }
       ]
     ],
     "experiments": {
